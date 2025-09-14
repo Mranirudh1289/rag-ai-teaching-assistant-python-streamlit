@@ -1,0 +1,3 @@
+Based on the subtitles you provided, I found a relevant chunk where he talks about widgets. 
+
+He mentions that "In this video we will see about widgets" at timestamps 14:47–14:49 seconds. You can go to that part of the video to learn more. That's where he initially introduces the topic of widgets in this streamlit.
